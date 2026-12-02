@@ -1,11 +1,11 @@
 @import "tailwindcss";
 
 :root {
-  --background: #09090b;
-  --foreground: #f4f4f5;
-  --card: #121215;
-  --card-border: #27272a;
-  --muted: #a1a1aa;
+  --background: #f8f4e9;
+  --foreground: #123f3e;
+  --card: #ffffff;
+  --card-border: #d8cfae;
+  --muted: #4a6b69;
 }
 
 @theme inline {
@@ -16,7 +16,7 @@
 }
 
 html {
-  color-scheme: dark;
+  color-scheme: light;
 }
 
 body {

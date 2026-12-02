@@ -1,15 +1,15 @@
 export default function Contact() {
   return (
-    <section id="contact" className="py-16 sm:py-20 border-b border-zinc-800/80">
+    <section id="contact" className="py-16 sm:py-20 border-b border-[#123f3e]/15">
       <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 space-y-6">
         <div className="space-y-1">
-          <span className="text-xs font-mono font-semibold tracking-wider text-emerald-400 uppercase">
+          <span className="text-xs font-mono font-semibold tracking-wider text-[#8a6d2b] uppercase">
             CONNECT
           </span>
-          <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-zinc-100">
+          <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-[#123f3e]">
             Contact
           </h2>
-          <p className="text-xs sm:text-sm text-zinc-400 max-w-md">
+          <p className="text-xs sm:text-sm text-[#4a6b69] max-w-md">
             Available for discussions regarding defensive security, SOC operations, systems engineering, and information assurance roles.
           </p>
         </div>
@@ -18,10 +18,10 @@ export default function Contact() {
           {/* Email button */}
           <a
             href="mailto:karter.kws@gmail.com"
-            className="inline-flex items-center gap-2 rounded-lg border border-zinc-800 bg-zinc-900/60 px-4 py-3 text-xs sm:text-sm font-mono text-zinc-200 hover:border-zinc-700 hover:bg-zinc-800 hover:text-white transition-colors"
+            className="inline-flex items-center gap-2 rounded-lg border border-[#123f3e]/20 bg-white/70 px-4 py-3 text-xs sm:text-sm font-mono text-[#123f3e] hover:border-[#123f3e]/30 hover:bg-[#123f3e] hover:text-[#123f3e] transition-colors"
           >
             <svg
-              className="h-4 w-4 stroke-emerald-400 fill-none"
+              className="h-4 w-4 stroke-[#b9903f] fill-none"
               viewBox="0 0 24 24"
               strokeWidth="2"
               strokeLinecap="round"
@@ -39,10 +39,10 @@ export default function Contact() {
             href="https://github.com/karter-s"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-lg border border-zinc-800 bg-zinc-900/60 px-4 py-3 text-xs sm:text-sm font-mono text-zinc-200 hover:border-zinc-700 hover:bg-zinc-800 hover:text-white transition-colors"
+            className="inline-flex items-center gap-2 rounded-lg border border-[#123f3e]/20 bg-white/70 px-4 py-3 text-xs sm:text-sm font-mono text-[#123f3e] hover:border-[#123f3e]/30 hover:bg-[#123f3e] hover:text-[#123f3e] transition-colors"
           >
             <svg
-              className="h-4 w-4 fill-emerald-400"
+              className="h-4 w-4 fill-[#b9903f]"
               viewBox="0 0 24 24"
               aria-hidden="true"
             >

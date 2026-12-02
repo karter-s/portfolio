@@ -2,29 +2,29 @@ import Image from "next/image";
 
 export default function Hero() {
   return (
-    <section className="relative py-12 sm:py-16 border-b border-zinc-800/80">
+    <section className="relative py-12 sm:py-16 border-b border-[#123f3e]/15">
       <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col-reverse sm:flex-row items-start sm:items-center justify-between gap-6 sm:gap-8">
           <div className="flex flex-col items-start gap-4 max-w-2xl">
             {/* Operational Status Badge */}
-            <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-950/30 px-3 py-1 text-xs font-mono font-medium text-emerald-400">
+            <div className="inline-flex items-center gap-2 rounded-full border border-[#b9903f]/40 bg-[#b9903f]/10 px-3 py-1 text-xs font-mono font-medium text-[#8a6d2b]">
               <span className="relative flex h-2 w-2">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75"></span>
-                <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500"></span>
+                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#b9903f] opacity-75"></span>
+                <span className="relative inline-flex h-2 w-2 rounded-full bg-[#b9903f]"></span>
               </span>
-              <span>U.S. Army Sergeant • Transitioning to Cybersecurity</span>
+              <span>U.S. Army Veteran • IT Service Desk Specialist II, USAFA</span>
             </div>
 
             {/* Core Identity */}
             <div className="space-y-1.5">
-              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-zinc-100">
+              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-[#123f3e]">
                 Karter Steinle
               </h1>
-              <p className="text-lg sm:text-xl font-mono text-zinc-300">
+              <p className="text-lg sm:text-xl font-mono text-[#2a5a58]">
                 Cybersecurity &amp; Technical Operations
               </p>
-              <p className="text-sm sm:text-base text-emerald-400 font-mono">
-                Building practical experience in defensive security, systems security, and information assurance.
+              <p className="text-sm sm:text-base text-[#8a6d2b] font-mono">
+                Security+ certified, Network+ in progress. IT Service Desk Specialist II at the U.S. Air Force Academy, building practical experience in defensive security, systems security, and information assurance.
               </p>
             </div>
 
@@ -32,7 +32,7 @@ export default function Hero() {
             <div className="flex flex-wrap items-center gap-3 pt-1">
               <a
                 href="#featured-work"
-                className="inline-flex items-center gap-1.5 rounded-md bg-zinc-100 px-3.5 py-2 text-xs sm:text-sm font-semibold text-zinc-950 hover:bg-zinc-200 transition-colors"
+                className="inline-flex items-center gap-1.5 rounded-md bg-[#123f3e] px-3.5 py-2 text-xs sm:text-sm font-semibold text-[#f8f4e9] hover:bg-[#0e3231] transition-colors"
               >
                 <span>View Featured Work</span>
                 <span aria-hidden="true">↓</span>
@@ -42,7 +42,7 @@ export default function Hero() {
                 href="https://github.com/karter-s"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 rounded-md border border-zinc-800 bg-zinc-900/90 px-3.5 py-2 text-xs sm:text-sm font-semibold text-zinc-200 hover:border-zinc-700 hover:bg-zinc-800 hover:text-white transition-colors"
+                className="inline-flex items-center gap-1.5 rounded-md border border-[#123f3e]/20 bg-white/90 px-3.5 py-2 text-xs sm:text-sm font-semibold text-[#123f3e] hover:border-[#123f3e]/30 hover:bg-[#123f3e] hover:text-[#123f3e] transition-colors"
               >
                 <svg
                   className="h-4 w-4 fill-current"
@@ -60,7 +60,7 @@ export default function Hero() {
 
               <a
                 href="mailto:karter.kws@gmail.com"
-                className="inline-flex items-center gap-1.5 rounded-md border border-zinc-800 bg-zinc-900/90 px-3.5 py-2 text-xs sm:text-sm font-semibold text-zinc-200 hover:border-zinc-700 hover:bg-zinc-800 hover:text-white transition-colors"
+                className="inline-flex items-center gap-1.5 rounded-md border border-[#123f3e]/20 bg-white/90 px-3.5 py-2 text-xs sm:text-sm font-semibold text-[#123f3e] hover:border-[#123f3e]/30 hover:bg-[#123f3e] hover:text-[#123f3e] transition-colors"
               >
                 <svg
                   className="h-4 w-4 stroke-current fill-none"
@@ -80,8 +80,8 @@ export default function Hero() {
 
           {/* Compact Profile Image Container */}
           <div className="shrink-0 self-center sm:self-auto">
-            <div className="relative h-28 w-28 sm:h-36 sm:w-36 rounded-2xl border border-zinc-800 bg-zinc-900/80 p-1 shadow-lg shadow-zinc-950/60">
-              <div className="relative h-full w-full overflow-hidden rounded-xl bg-zinc-950">
+            <div className="relative h-28 w-28 sm:h-36 sm:w-36 rounded-2xl border border-[#123f3e]/20 bg-white/80 p-1 shadow-lg shadow-[#123f3e]/20">
+              <div className="relative h-full w-full overflow-hidden rounded-xl bg-[#f8f4e9]">
                 <Image
                   src="/headshot.png"
                   alt="Karter Steinle"

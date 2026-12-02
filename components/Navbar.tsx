@@ -2,18 +2,18 @@ import Link from "next/link";
 
 export default function Navbar() {
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-zinc-800/80 bg-zinc-950/80 backdrop-blur-md">
+    <header className="sticky top-0 z-50 w-full border-b border-[#123f3e]/15 bg-[#f8f4e9]/80 backdrop-blur-md">
       <div className="mx-auto flex h-14 sm:h-16 max-w-5xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <Link
           href="/"
           className="group flex items-center gap-2 text-xs sm:text-sm font-mono tracking-tight"
         >
-          <span className="flex h-2 w-2 rounded-full bg-emerald-500 shadow-[0_0_8px_rgba(16,185,129,0.7)]"></span>
-          <span className="font-semibold text-zinc-100 group-hover:text-emerald-400 transition-colors">
+          <span className="flex h-2 w-2 rounded-full bg-[#b9903f] shadow-[0_0_8px_rgba(16,185,129,0.7)]"></span>
+          <span className="font-semibold text-[#123f3e] group-hover:text-[#8a6d2b] transition-colors">
             KARTER STEINLE
           </span>
-          <span className="hidden sm:inline text-zinc-600">{"//"}</span>
-          <span className="hidden sm:inline text-xs text-zinc-400">
+          <span className="hidden sm:inline text-[#6b7f7d]">{"//"}</span>
+          <span className="hidden sm:inline text-xs text-[#4a6b69]">
             TECHNICAL OPERATIONS
           </span>
         </Link>
@@ -21,25 +21,31 @@ export default function Navbar() {
         <nav className="flex items-center gap-4 sm:gap-6 text-xs sm:text-sm font-mono">
           <Link
             href="/#featured-work"
-            className="text-zinc-400 hover:text-zinc-100 transition-colors"
+            className="text-[#4a6b69] hover:text-[#123f3e] transition-colors"
           >
             Work
           </Link>
           <Link
+            href="/#freelance"
+            className="text-[#4a6b69] hover:text-[#123f3e] transition-colors"
+          >
+            Freelance
+          </Link>
+          <Link
             href="/#about"
-            className="text-zinc-400 hover:text-zinc-100 transition-colors"
+            className="text-[#4a6b69] hover:text-[#123f3e] transition-colors"
           >
             About
           </Link>
           <Link
             href="/#foundations"
-            className="text-zinc-400 hover:text-zinc-100 transition-colors"
+            className="text-[#4a6b69] hover:text-[#123f3e] transition-colors"
           >
             Foundations
           </Link>
           <Link
             href="/#contact"
-            className="text-zinc-400 hover:text-zinc-100 transition-colors"
+            className="text-[#4a6b69] hover:text-[#123f3e] transition-colors"
           >
             Contact
           </Link>
@@ -48,7 +54,7 @@ export default function Navbar() {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="GitHub Profile"
-            className="ml-1 sm:ml-2 flex items-center gap-1.5 rounded border border-zinc-800 bg-zinc-900/80 px-2.5 py-1 text-xs text-zinc-300 hover:border-zinc-700 hover:bg-zinc-800 hover:text-zinc-100 transition-colors"
+            className="ml-1 sm:ml-2 flex items-center gap-1.5 rounded border border-[#123f3e]/20 bg-white/80 px-2.5 py-1 text-xs text-[#2a5a58] hover:border-[#123f3e]/30 hover:bg-[#123f3e] hover:text-[#123f3e] transition-colors"
           >
             <svg
               className="h-3.5 w-3.5 fill-current"
