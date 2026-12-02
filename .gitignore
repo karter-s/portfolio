@@ -43,3 +43,7 @@ next-env.d.ts
 # local AI/dev agent instructions
 AGENTS.md
 CLAUDE.md
+
+.open-next/
+.wrangler/
+.dev.vars
